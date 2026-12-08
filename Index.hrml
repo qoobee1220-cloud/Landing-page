@@ -1,0 +1,99 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Welcome</title>
+<meta name="description" content="Welcome. Continue to the external website bounty16.com.">
+<meta property="og:title" content="Welcome">
+<meta property="og:description" content="Continue to bounty16.com">
+<meta property="og:type" content="website">
+
+<style>
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg,#101c32,#263f60);
+  color: white;
+}
+
+.container {
+  width: 90%;
+  max-width: 400px;
+  padding: 35px 25px;
+  text-align: center;
+  background: #ffffff12;
+  border: 1px solid #ffffff30;
+  border-radius: 18px;
+}
+
+h1 { font-size: 30px; }
+
+p {
+  color: #e1e8f0;
+  line-height: 1.6;
+}
+
+.destination {
+  padding: 12px;
+  background: #ffffff15;
+  border-radius: 8px;
+  margin: 20px 0;
+  overflow-wrap: anywhere;
+}
+
+button {
+  width: 100%;
+  padding: 16px;
+  border: 0;
+  border-radius: 9px;
+  background: white;
+  color: #172b46;
+  font-size: 17px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+button:active { opacity: .8; }
+
+.small {
+  font-size: 12px;
+  margin-top: 20px;
+}
+</style>
+</head>
+
+<body>
+<div class="container">
+  <h1>Welcome!</h1>
+
+  <p>
+    You are about to visit an external website.
+  </p>
+
+  <div class="destination">
+    Destination: bounty16.com
+  </div>
+
+  <a
+    href="https://bounty16.com/?t=1&amp;d=qUjDNPc"
+    target="_blank"
+    rel="noopener noreferrer"
+  >
+    <button type="button">CONTINUE</button>
+  </a>
+
+  <p class="small">
+    Please verify the destination before continuing.
+  </p>
+</div>
+</body>
+</html>
+    
